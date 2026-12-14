@@ -16,5 +16,8 @@ class DatabaseSeeder extends Seeder
                 'password' => 'admin123',
             ]
         );
+        $this->call([
+            ProjectSeeder::class,
+        ]);
     }
 }
